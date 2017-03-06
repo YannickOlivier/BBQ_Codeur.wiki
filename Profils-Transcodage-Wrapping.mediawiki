@@ -1,10 +1,9 @@
 # Définition des différents profils et des différents paramètres FFMPEG :
 
 {| class="wikitable"
-!colspan="9"|x265 tunable - no audio
+!colspan="8"|x265 tunable - no audio
 |-
 |Input
-|Vidéo
 |Codec
 |Débit cible
 |GOP
@@ -13,7 +12,6 @@
 |Profondeur de découpage (CTU option)
 |WPP
 |-
-|
 | -i $file
 |
 |}
