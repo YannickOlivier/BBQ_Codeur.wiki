@@ -1,4 +1,4 @@
-Hyper fast Audio and Video encoder
+<pre><code>Hyper fast Audio and Video encoder
 usage: ffmpeg [options] [[infile options] -i infile]... {[outfile options] outfile}...
 
 Getting help:
@@ -108,3 +108,4 @@ Subtitle options:
 -spre preset        set the subtitle options to the indicated preset
 
 
+</code></pre>
