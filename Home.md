@@ -3,7 +3,7 @@ Objectif du projet :
 -	Documentation simple
 -	Interface simple d’utilisation
 -	Deux modes : un mode USER FRIENDLY un mode ADVANCED 
-o	USER FRIENDLY :
+>> 	USER FRIENDLY :
 	Compromis entre vitesse et qualité d’encodage
 o	ADVANCED : 
 	Différents réglages 
