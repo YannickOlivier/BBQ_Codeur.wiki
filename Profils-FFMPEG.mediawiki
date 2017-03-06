@@ -1,0 +1,26 @@
+# Définition des différents profils et des différents paramètres :
+
+{| class="wikitable"
+!colspan="6"|x265 tunable - no audio
+|-
+! Profil
+| Input
+|Vidéo
+|Codec
+|
+|Danois
+|Croissant
+|- -i $file
+|}
+
+{| class="wikitable"
+!colspan="6"|x265 loosles - no audio
+|-
+! Profil
+| Input
+|Vidéo
+|Codec
+|
+|Danois
+|Croissant
+|}
