@@ -1,12 +1,13 @@
-Objectif du projet : 
--	Réaliser un outil de transcodage à travers une interface web 
--	Documentation simple
--	Interface simple d’utilisation
--	Deux modes : un mode USER FRIENDLY un mode ADVANCED 
->> 	USER FRIENDLY :
-	Compromis entre vitesse et qualité d’encodage
-o	ADVANCED : 
-	Différents réglages 
+### Objectif du projet : 
+
+* Réaliser un outil de transcodage à travers une interface web 
+* Documentation simple
+* Interface simple d’utilisation
+* Deux modes : un mode USER FRIENDLY un mode ADVANCED 
+* * USER FRIENDLY :
+* * * *Compromis entre vitesse et qualité d’encodage
+* * ADVANCED : 
+* * * Différents réglages 
 
 
 Fonctions et fonctionnalités principales :
