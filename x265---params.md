@@ -1,4 +1,4 @@
-` Hyper fast Audio and Video encoder
+> Hyper fast Audio and Video encoder
 usage: ffmpeg [options] [[infile options] -i infile]... {[outfile options] outfile}...
 
 Getting help:
@@ -105,4 +105,6 @@ Subtitle options:
 -stag fourcc/tag    force subtitle tag/fourcc
 -fix_sub_duration   fix subtitles duration
 -canvas_size size   set canvas size (WxH or abbreviation)
--spre preset        set the subtitle options to the indicated preset `
+-spre preset        set the subtitle options to the indicated preset
+
+
