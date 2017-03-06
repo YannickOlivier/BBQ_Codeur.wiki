@@ -4,10 +4,10 @@
 * Documentation simple
 * Interface simple d’utilisation
 * Deux modes : un mode USER FRIENDLY un mode ADVANCED 
-* * USER FRIENDLY :
-* * * *Compromis entre vitesse et qualité d’encodage
-* * ADVANCED : 
-* * * Différents réglages 
+** USER FRIENDLY :
+****Compromis entre vitesse et qualité d’encodage
+** ADVANCED : 
+*** Différents réglages 
 
 
 Fonctions et fonctionnalités principales :
