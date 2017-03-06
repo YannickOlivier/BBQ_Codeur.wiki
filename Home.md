@@ -14,18 +14,18 @@
 
 ## Fonctions et fonctionnalités principales :
      
-    * Global :
+* Global :
      * Gérer les logs : onglet ou page web ?
      * Serveur NODE.JS : multiplateforme
      * Push des sources sur GIT
 
-    * Envoyer des médias au serveur
+* Envoyer des médias au serveur
       * Drag and drop d’un fichier (plusieurs fichiers) 
        * HTTP
       * Watchfolder d’un dossier 
        * FTP : un dossier par config
 
-    * Transcoder
+* Transcoder
      * INPUT :
       * Vérification du fichier en entrée : différentes règles (ffprobe)
       * Permet d’afficher les caractéristiques du fichier en entrée
