@@ -1,4 +1,4 @@
-# Début du projet : réalisation d'un codeur HEVC utilisable via une interface Web
+# Réalisation d'un codeur HEVC utilisable via une interface Web
 
 ## Objectif du projet : 
 
@@ -15,15 +15,15 @@
 ## Fonctions et fonctionnalités principales :
      
 ### Global :
-     * Gérer les logs : onglet ou page web ?
-     * Serveur NODE.JS : multiplateforme
-     * Push des sources sur GIT
+* Gérer les logs : onglet ou page web ?
+* Serveur NODE.JS : multiplateforme
+* Push des sources sur GIT
 
 ### Envoyer des médias au serveur :
-      * Drag and drop d’un fichier (plusieurs fichiers) 
-       * HTTP
-      * Watchfolder d’un dossier 
-       * FTP : un dossier par config
+* Drag and drop d’un fichier (plusieurs fichiers) 
+    * HTTP
+* Watchfolder d’un dossier 
+    * FTP : un dossier par config
 
 ### Transcoder : 
 
@@ -43,4 +43,4 @@
 * Délivrer le média :
       * Téléchargement du fichier en http
       * Téléchargement du LOT en ZIP
-      * Envoi via WeTrasnfer
+      * Envoi via WeTransfer
