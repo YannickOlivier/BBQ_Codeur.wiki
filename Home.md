@@ -19,14 +19,15 @@
      * Serveur NODE.JS : multiplateforme
      * Push des sources sur GIT
 
-### Envoyer des médias au serveur
+### Envoyer des médias au serveur :
       * Drag and drop d’un fichier (plusieurs fichiers) 
        * HTTP
       * Watchfolder d’un dossier 
        * FTP : un dossier par config
 
-### Transcoder
-     * INPUT :
+### Transcoder : 
+
+* INPUT :
       * Vérification du fichier en entrée : différentes règles (ffprobe)
       * Permet d’afficher les caractéristiques du fichier en entrée
       * Affichage de la vignette GIF
@@ -35,11 +36,11 @@
       * Création d’un profil en JSON (création d’un string pour ffmpeg)
       * Prise en charge du H264 dans les profils (basic) 
       * Pourcentage d’avancement 1/XX
-     * OUTPUT :
+* OUTPUT :
       * Vérification des aspects techniques : ffprobe
       * Temps d’encodage du fichier
       * PSNR avec graphique
-     * Délivrer le média :
+* Délivrer le média :
       * Téléchargement du fichier en http
       * Téléchargement du LOT en ZIP
       * Envoi via WeTrasnfer
