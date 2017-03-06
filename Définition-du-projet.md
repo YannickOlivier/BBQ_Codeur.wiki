@@ -31,7 +31,7 @@
       * Vérification du fichier en entrée : différentes règles (ffprobe)
       * Permet d’afficher les caractéristiques du fichier en entrée
       * Affichage de la vignette GIF
-     * Traitement :
+* Traitement :
       * Différents profils d’encodage 
       * Création d’un profil en JSON (création d’un string pour ffmpeg)
       * Prise en charge du H264 dans les profils (basic) 
