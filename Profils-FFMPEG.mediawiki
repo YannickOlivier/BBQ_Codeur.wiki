@@ -1,17 +1,21 @@
-# Définition des différents profils et des différents paramètres :
+# Définition des différents profils et des différents paramètres FFMPEG :
 
 {| class="wikitable"
-!colspan="6"|x265 tunable - no audio
+!colspan="9"|x265 tunable - no audio
 |-
-! Profil
-| Input
+|Input
 |Vidéo
 |Codec
+|Débit cible
+|GOP
+|QP
+|CTU
+|Profondeur de découpage (CTU option)
+|WPP
+|-
 |
-|Danois
-|Croissant
-|- -i $file
-|ER
+| -i $file
+|
 |}
 
 {| class="wikitable"
@@ -21,7 +25,9 @@
 | Input
 |Vidéo
 |Codec
+|Débit cible
 |
-|Danois
 |Croissant
 |}
+
+# Définition des paramètres MXF :
